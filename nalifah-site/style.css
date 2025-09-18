@@ -1,0 +1,175 @@
+:root {
+  --pink: #f9d5ec;
+  --pink-dark: #f48fb1;
+  --bg: #fff0f6;
+  --text: #3a3a3a;
+  --muted: #6b7280;
+  --card: #ffffff;
+  --radius: 12px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 50px 20px 30px;
+  background: var(--pink);
+}
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-bottom: 15px;
+}
+header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+header p {
+  font-size: 16px;
+  color: #5c2d44;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: var(--pink-dark);
+  display: flex;
+  justify-content: center;
+  padding: 12px;
+  z-index: 1000;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Container & sections */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+section {
+  margin-bottom: 40px;
+  background: var(--card);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  scroll-margin-top: 70px;
+}
+section h2 {
+  margin-bottom: 15px;
+  color: #5c2d44;
+}
+
+/* Education */
+.education-list {
+  list-style: none;
+  padding-left: 0;
+}
+.education-list li {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-left: 4px solid var(--pink-dark);
+  background: var(--pink);
+  border-radius: var(--radius);
+}
+.education-list strong {
+  color: #5c2d44;
+}
+
+/* Skills */
+.skills ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.skills li {
+  background: var(--pink);
+  padding: 8px 14px;
+  border-radius: var(--radius);
+}
+
+/* Portfolio */
+.portfolio-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.portfolio-item {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.portfolio-item:hover {
+  transform: translateY(-5px);
+}
+
+/* Project nyata */
+.portfolio-item.project {
+  border: 2px solid var(--pink-dark);
+  background: var(--pink);
+  color: #5c2d44;
+  font-weight: bold;
+}
+
+/* Project Coming Soon */
+.portfolio-item.coming-soon {
+  border: 2px dashed var(--pink-dark);
+  background: #fff;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Contact */
+#contact {
+  padding: 30px;
+  text-align: center;
+}
+#contact p {
+  margin-bottom: 10px;
+}
+#contact a {
+  color: var(--pink-dark);
+  font-weight: bold;
+  text-decoration: none;
+}
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: var(--pink);
+  color: #5c2d44;
+  font-size: 14px;
+}
